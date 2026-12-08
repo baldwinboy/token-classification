@@ -99,7 +99,7 @@ rfc3987-syntax==1.1.0
 rpds-py==0.30.0
 safetensors==0.7.0
 send2trash==2.0.0
-setuptools==70.2.0
+setuptools==84.1.0
 six==1.17.0
 smart-open==7.5.0
 soupsieve==2.8.1
